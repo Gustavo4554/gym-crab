@@ -1,0 +1,126 @@
+:root {
+  --primary: #007bff;
+  --bg: #121212;
+  --card: #1e1e1e;
+  --text: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, sans-serif;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  height: 80px; /* Altura para acomodar sua logo */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid #333;
+  background: #1a1a1a;
+}
+
+.logo-header {
+  height: 60px; /* Mantenha o tamanho que você gostou aqui */
+  width: auto;
+}
+
+.content {
+  padding: 20px;
+  flex: 1;
+  width: 100%;
+}
+
+/* Container que a Água e Treinos usam */
+.grupo-container {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.03);
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.card-item {
+  background: var(--card);
+  padding: 14px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+/* PADRONIZAÇÃO DOS CHECKBOXES */
+input[type="checkbox"] {
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--primary);
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  position: relative;
+  flex-shrink: 0; /* Impede que o quadrado diminua se o texto for longo */
+}
+
+input[type="checkbox"]:checked {
+  background: var(--primary);
+}
+
+input[type="checkbox"]:checked::after {
+  content: '✔';
+  position: absolute;
+  color: white;
+  font-size: 16px;
+  left: 3px;
+  top: -2px;
+}
+
+/* Estilo para os inputs de carga não quebrarem */
+.input-carga {
+  width: 65px;
+  background: #2a2a2a;
+  border: 1px solid #444;
+  color: var(--primary);
+  padding: 8px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.tab-bar {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  max-width: 500px;
+  background: #1a1a1a;
+  display: flex;
+  border-top: 1px solid #333;
+}
+
+.tab-bar button {
+  flex: 1;
+  padding: 20px 0;
+  background: none;
+  border: none;
+  color: #888;
+}
+
+.tab-bar button.active {
+  color: var(--primary);
+  border-top: 3px solid var(--primary);
+}

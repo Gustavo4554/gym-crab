@@ -1,0 +1,19 @@
+/* No final do seu App.css */
+
+.card-item button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.card-item button:active {
+  opacity: 0.5;
+}
+
+.grupo-container {
+  background: rgba(255, 255, 255, 0.02);
+  padding: 10px;
+  border-radius: 15px;
+}
